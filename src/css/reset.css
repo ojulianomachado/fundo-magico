@@ -1,0 +1,5 @@
+*{
+    margin: 0; /* espaçcamento externo */
+    padding: 0; /* espaçamento interno */
+    box-sizing: border-box;
+}
